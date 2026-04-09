@@ -268,7 +268,7 @@ Players are allowed to modify (mod) the game for personal use, learning, and cre
 
 You can:
 
-* Edit the source code
+* Edit the game code
 * Add new commands or features
 * Customize visuals and behavior
 
